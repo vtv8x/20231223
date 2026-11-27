@@ -31,3 +31,4 @@ gia hạn 20261027
 #20261226
 gia hạn 20261226
 #20261103 đợi gia hạn 26_12
+#20261127 bị hết hạn gemini pro 1 tuần
